@@ -103,7 +103,8 @@ Excel Solver's Simplex LP method was used to determine the optimal supply alloca
 ## Project Deliverables
 
 - [Excel Optimization Model](Natural_Gas_Optimization_Model.xlsx)
-- [Project Presentation (PDF)](Natural_Gas_Optimization_Presentation.pdf)
+- [Project Presentation (PDF)](Natural_Gas_Optimization_Presentation%28pdf%29.pdf)
+
 
 ## Skills Demonstrated
 

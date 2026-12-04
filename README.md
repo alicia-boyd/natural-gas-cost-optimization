@@ -1,2 +1,2 @@
-# natural-gas-cost-poptimization
+# natural-gas-cost-optimization
 MBA business analytics project using Excel Solver, linear programming, and scenario analysis to minimize natural gas supply costs under operational and environmental constraints.

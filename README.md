@@ -76,13 +76,21 @@ Excel Solver's Simplex LP method was used to determine the optimal supply alloca
 - Operating cost increase: 8.67%
 - Methane emissions reduction: 40%
 
-## Key Business Insights
+## Data Visualizations
 
-- Selecting the least expensive supply method alone does not necessarily produce a feasible solution.
-- Environmental constraints influence optimal supply decisions.
-- Emission-controlled production reaches maximum capacity under stricter regulations.
-- Capacity limitations increase reliance on more expensive external suppliers.
-- Scenario analysis supports proactive financial and operational planning.
+### Daily Operating Cost Comparison
+
+![Daily Operating Cost Comparison](daily-operating-cost.png)
+
+### Daily Methane Emissions Comparison
+
+![Daily Methane Emissions Comparison](methane-emissions.png)
+
+### Natural Gas Supply Mix by Scenario
+
+![Natural Gas Supply Mix](natural-gas-supply-mix.png)
+
+
 
 ## Managerial Recommendations
 
